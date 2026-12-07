@@ -5,7 +5,10 @@
 MGAL is a long-text benchmark built from official United Nations documents, spanning **six granularities** of tasks — word-level QA, sentence-level cloze, paragraph filling, document summarization, and cross-lingual translation — each paired across **six languages**: Arabic (AR), Chinese (ZH), English (EN), French (FR), Russian (RU), and Spanish (ES).
 
 
-📄 For the full dataset description, statistics, and examples, see **[Overview.pdf](./Overview.pdf)**.
+<p align="center">
+  <img src="./overview.png" alt="MGAL Overview" width="100%">
+</p>
+<p align="center"><em>Overview of MGAL: (a) multilingual long-context documents, (b) multi-task suite, (c) granularity-aware tasks, and (d) evaluation & analysis.</em></p>
 
 ## Dataset Structure
 
