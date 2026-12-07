@@ -14,18 +14,18 @@ MGAL is a long-text benchmark built from official United Nations documents, span
 
 | Task | Granularity | #Samples | Files |
 |---|---|---|---|
-| Single-Hop QA | word | 420 per language | `word/word_single_qa_{LANG}.jsonl` |
-| Multi-Hop QA | word | 420 per language | `word/word_multi_qa_{LANG}.jsonl` |
-| Cloze (completion) | sentence | 420 (AR subset: 412) | `sentence/` |
-| Paragraph Filling | paragraph | 412 | `paragraph/` |
-| Summarization | document | 420 | `document/` |
-| Translation | pairwise | 420 (30 directed pairs) | `translation/` |
+| Single-Hop QA | word | 140 docs × 3 questions (= 420 per language) | `word/word_single_qa.jsonl` |
+| Multi-Hop QA | word | 70 docs × 6 questions (= 420 per language) | `word/word_multi_qa.jsonl` |
+| Cloze (completion) | sentence | 420 (AR subset: 412) | `sentence/sentence_420_final.jsonl` |
+| Paragraph Filling | paragraph | 412 | `paragraph/paragraph_420_final.jsonl` |
+| Summarization | document | 420 | `document/summary_420_final.jsonl` |
+| Translation | pairwise | 420 (30 directed pairs) | `translation/translation_420_final.jsonl` |
 
 ## Data Access
 
-The full dataset is hosted on Google Drive: **[Download here](GOOGLE_DRIVE_LINK)**
+The full dataset is hosted on Google Drive: **[Download here](https://drive.google.com/drive/folders/1c1uUVQOWZRKaypZLu6zQe5kezAZg_FKY?usp=drive_link)**
 
-(After downloading, the `sentence` archive is split into parts — merge them with `cat` before `gunzip`; the other archives decompress directly. All files are UTF-8 JSONL.)
+All files are UTF-8 JSONL with one JSON object per line. In the word-level files, each line is one document that contains all six languages under `input` and `output`; the sentence and paragraph files follow the same six-language layout, and the translation file contains one source/target pair per line.
 
 ## License
 
