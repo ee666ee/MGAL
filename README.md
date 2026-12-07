@@ -25,11 +25,6 @@ MGAL is a long-text benchmark built from official United Nations documents, span
 
 The full dataset is hosted on Google Drive: **[Download here](https://drive.google.com/drive/folders/1c1uUVQOWZRKaypZLu6zQe5kezAZg_FKY?usp=drive_link)**
 
-All files are UTF-8 JSONL with one JSON object per line. In the word-level files, each line is one document that contains all six languages under `input` and `output`; the sentence and paragraph files follow the same six-language layout, and the translation file contains one source/target pair per line.
-
-## License
-
-For research use. Source documents are official United Nations records.
 
 ## Citation
 
